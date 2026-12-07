@@ -989,7 +989,7 @@
 },
 "제95조": {
 "t": "교육시간 및 교육내용 등",
-"x": "① 특수형태근로종사자로부터 노무를 제공받는 자가 법 제77조제2항에 따라 특수형태근로종사자에 대하여 실시해야 하는 안전 및 보건에 관한 교육시간은 별표 4와 같고, 교육내용은 별표 5와 같다.\n② 특수형태근로종사자로부터 노무를 제공받는 자가 제1항에 따른 교육을 자체적으로 실시하는 경우 교육을 할 수 있는 사람은 제26조제3항 각 호의 어느 하나에 해당하는 사람으로 한다.\n③ 특수형태근로종사자로부터 노무를 제공받는 자는 제1항에 따른 교육을 안전보건교육기관에 위탁할 수 있다.\n④ 제1항에 따른 교육을 실시하기 위한 교육방법과 그 밖에 교육에 필요한 사항은 고용노동부장관이 정하여 고시한다.\n⑤ 특수형태근로종사자의 교육면제에 대해서는 제27조제4항을 준용한다. 이 경우 \"사업주\"는 \"특수형태근로종사자로부터 노무를 제공받는 자\"로, \"근로자\"는 \"특수형태근로종사자\"로, \"채용\"은 \"최초 노무제공\"으로 본다."
+"x": "① 특수형태근로종사자로부터 노무를 제공받는 자가 법 제77조제2항에 따라 특수형태근로종사자에 대하여 실시해야 하는 안전 및 보건에 관한 교육시간은 별표 4와 같고, 교육내용은 별표 5와 같다.\n② 특수형태근로종사자로부터 노무를 제공받는 자가 제1항에 따른 교육을 자체적으로 실시하는 경우 교육을 할 수 있는 사람은 제26조제3항 각 호의 어느 하나에 해당하는 사람으로 한다.\n③ 특수형태근로종사자로부터 노무를 제공받는 자는 제1항에 따른 교육을 안전보건교육기관에 위탁할 수 있다.\n④ 제1항에 따른 교육을 실시하기 위한 교육방법과 그 밖에 교육에 필요한 사항은 고용노동부장관이 정하여 고시한다.\n⑤ 특수형태근로종사자의 교육면제에 대해서는 제27조제5항을 준용한다. 이 경우 \"사업주\"는 \"특수형태근로종사자로부터 노무를 제공받는 자\"로, \"근로자\"는 \"특수형태근로종사자\"로, \"채용\"은 \"최초 노무제공\"으로 본다. <개정 2026.12.2>"
 },
 "제96조": {
 "t": "프로그램의 내용 및 시행",
@@ -1098,7 +1098,7 @@
 "t": "안전보건관리규정의 세부 내용(제25조제2항 관련)"
 },
 "별표 4": {
-"h": "08c1658dc674",
+"h": "24464bcf8524",
 "t": "안전보건교육 교육과정별 교육시간(제26조제1항 등 관련)"
 },
 "별표 5": {
@@ -1122,677 +1122,677 @@
 "t": "안전보건표지의 기본모형(제40조제1항 관련)"
 }
 },
-"ef": "20260801",
+"ef": "20261203",
 "fms": [
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463337",
+"hwp": "/LSW/flDownload.do?flSeq=172104953",
 "n": "1",
-"pdf": "/LSW/flDownload.do?flSeq=167463339",
+"pdf": "/LSW/flDownload.do?flSeq=172104955",
 "t": "통합 산업재해 현황 조사표"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463345",
+"hwp": "/LSW/flDownload.do?flSeq=172104961",
 "n": "2",
-"pdf": "/LSW/flDownload.do?flSeq=167463347",
+"pdf": "/LSW/flDownload.do?flSeq=172104963",
 "t": "안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463351",
+"hwp": "/LSW/flDownload.do?flSeq=172104967",
 "n": "3",
-"pdf": "/LSW/flDownload.do?flSeq=167463353",
+"pdf": "/LSW/flDownload.do?flSeq=172104969",
 "t": "안전관리자ㆍ보건관리자ㆍ산업보건의 선임 등 보고서(건설업)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463357",
+"hwp": "/LSW/flDownload.do?flSeq=172104973",
 "n": "3의2",
-"pdf": "/LSW/flDownload.do?flSeq=167463359",
+"pdf": "/LSW/flDownload.do?flSeq=172104975",
 "t": "안전관리자ㆍ보건관리자ㆍ산업보건의 해임 등 보고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463363",
+"hwp": "/LSW/flDownload.do?flSeq=172104979",
 "n": "4",
-"pdf": "/LSW/flDownload.do?flSeq=167463365",
+"pdf": "/LSW/flDownload.do?flSeq=172104981",
 "t": "관리자(증원, 교체)명령서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463369",
+"hwp": "/LSW/flDownload.do?flSeq=172104985",
 "n": "5",
-"pdf": "/LSW/flDownload.do?flSeq=167463371",
+"pdf": "/LSW/flDownload.do?flSeq=172104987",
 "t": "안전ㆍ보건관리 업무계약서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463375",
+"hwp": "/LSW/flDownload.do?flSeq=172104991",
 "n": "6",
-"pdf": "/LSW/flDownload.do?flSeq=167463377",
+"pdf": "/LSW/flDownload.do?flSeq=172104993",
 "t": "지정신청서(법인 등 신청용)(안전관리전문기관, 보건관리전문기관, 건설재해예방전문지도기관, 자율안전검사기관, 안전인증기관, 안전검사기관, 특수건강진단기관, 작업환경측정기관(위탁/자체), 종합진단기관, 안전진단기관, 안전보건진단기관, 석면조사기관)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463381",
+"hwp": "/LSW/flDownload.do?flSeq=172104997",
 "n": "6의2",
-"pdf": "/LSW/flDownload.do?flSeq=167463383",
+"pdf": "/LSW/flDownload.do?flSeq=172104999",
 "t": "(안전관리전문기관, 보건관리전문기관, 건설재해예방전문지도기관)지정신청서(산업안전ㆍ보건지도사 신청용)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463387",
+"hwp": "/LSW/flDownload.do?flSeq=172105003",
 "n": "7",
-"pdf": "/LSW/flDownload.do?flSeq=167463389",
+"pdf": "/LSW/flDownload.do?flSeq=172105005",
 "t": "지정서(법인 등)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463393",
+"hwp": "/LSW/flDownload.do?flSeq=172105009",
 "n": "7의2",
-"pdf": "/LSW/flDownload.do?flSeq=167463395",
+"pdf": "/LSW/flDownload.do?flSeq=172105011",
 "t": "지정서(산업안전ㆍ보건지도사)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463399",
+"hwp": "/LSW/flDownload.do?flSeq=172105015",
 "n": "8",
-"pdf": "/LSW/flDownload.do?flSeq=167463401",
+"pdf": "/LSW/flDownload.do?flSeq=172105017",
 "t": "변경신청서(법인 등 신청용)(안전관리전문기관, 보건관리전문기관, 건설재해예방전문지도기관, 자율안전검사기관, 안전인증기관, 안전검사기관, 특수건강진단기관, 작업환경측정기관(위탁/자체), 종합진단기관, 안전진단기관(일반안전ㆍ건설안전진단기관), 안전보건진단기관, 석면조사기관)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463405",
+"hwp": "/LSW/flDownload.do?flSeq=172105021",
 "n": "8의2",
-"pdf": "/LSW/flDownload.do?flSeq=167463407",
+"pdf": "/LSW/flDownload.do?flSeq=172105023",
 "t": "(안전관리전문기관, 보건관리전문기관, 건설재해예방전문지도기관)변경신청서(산업안전ㆍ보건지도사 신청용)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463411",
+"hwp": "/LSW/flDownload.do?flSeq=172105027",
 "n": "9",
-"pdf": "/LSW/flDownload.do?flSeq=167463413",
+"pdf": "/LSW/flDownload.do?flSeq=172105029",
 "t": "근로자안전보건교육기관(등록, 변경등록)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463417",
+"hwp": "/LSW/flDownload.do?flSeq=172105033",
 "n": "10",
-"pdf": "/LSW/flDownload.do?flSeq=167463419",
+"pdf": "/LSW/flDownload.do?flSeq=172105035",
 "t": "직무교육기관(등록, 변경등록)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463423",
+"hwp": "/LSW/flDownload.do?flSeq=172105039",
 "n": "11",
-"pdf": "/LSW/flDownload.do?flSeq=167463425",
+"pdf": "/LSW/flDownload.do?flSeq=172105041",
 "t": "근로자안전보건교육기관 등록증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463429",
+"hwp": "/LSW/flDownload.do?flSeq=172105045",
 "n": "12",
-"pdf": "/LSW/flDownload.do?flSeq=167463431",
+"pdf": "/LSW/flDownload.do?flSeq=172105047",
 "t": "직무교육기관 등록증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463435",
+"hwp": "/LSW/flDownload.do?flSeq=172105051",
 "n": "13",
-"pdf": "/LSW/flDownload.do?flSeq=167463437",
+"pdf": "/LSW/flDownload.do?flSeq=172105053",
 "t": "건설업 기초안전ㆍ보건교육기관(등록, 변경)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463441",
+"hwp": "/LSW/flDownload.do?flSeq=172105057",
 "n": "14",
-"pdf": "/LSW/flDownload.do?flSeq=167463443",
+"pdf": "/LSW/flDownload.do?flSeq=172105099",
 "t": "건설업 기초안전ㆍ보건교육기관 등록증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463447",
+"hwp": "/LSW/flDownload.do?flSeq=172105103",
 "n": "15",
-"pdf": "/LSW/flDownload.do?flSeq=167463449",
+"pdf": "/LSW/flDownload.do?flSeq=172105105",
 "t": "직무교육 수강신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463453",
+"hwp": "/LSW/flDownload.do?flSeq=172105109",
 "n": "16",
-"pdf": "/LSW/flDownload.do?flSeq=167463455",
+"pdf": "/LSW/flDownload.do?flSeq=172105111",
 "t": "제조업 등 유해위험방지계획서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463459",
+"hwp": "/LSW/flDownload.do?flSeq=172105115",
 "n": "17",
-"pdf": "/LSW/flDownload.do?flSeq=167463461",
+"pdf": "/LSW/flDownload.do?flSeq=172105117",
 "t": "건설공사 유해위험방지계획서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463465",
+"hwp": "/LSW/flDownload.do?flSeq=172105121",
 "n": "18",
-"pdf": "/LSW/flDownload.do?flSeq=167463467",
+"pdf": "/LSW/flDownload.do?flSeq=172105123",
 "t": "유해위험방지계획서 자체심사서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463471",
+"hwp": "/LSW/flDownload.do?flSeq=172105127",
 "n": "19",
-"pdf": "/LSW/flDownload.do?flSeq=167463473",
+"pdf": "/LSW/flDownload.do?flSeq=172105129",
 "t": "유해위험방지계획서 산업안전지도사ㆍ산업보건지도사 평가결과서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463477",
+"hwp": "/LSW/flDownload.do?flSeq=172105133",
 "n": "20",
-"pdf": "/LSW/flDownload.do?flSeq=167463479",
+"pdf": "/LSW/flDownload.do?flSeq=172105135",
 "t": "유해위험방지계획서 심사 결과 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463483",
+"hwp": "/LSW/flDownload.do?flSeq=172105139",
 "n": "21",
-"pdf": "/LSW/flDownload.do?flSeq=167463485",
+"pdf": "/LSW/flDownload.do?flSeq=172105141",
 "t": "유해위험방지계획서 심사 결과(부적정) 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463489",
+"hwp": "/LSW/flDownload.do?flSeq=172105145",
 "n": "22",
-"pdf": "/LSW/flDownload.do?flSeq=167463491",
+"pdf": "/LSW/flDownload.do?flSeq=172105147",
 "t": "유해위험방지계획서 산업안전지도사ㆍ산업보건지도사 확인 결과서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463497",
+"hwp": "/LSW/flDownload.do?flSeq=172105153",
 "n": "23",
-"pdf": "/LSW/flDownload.do?flSeq=167463499",
+"pdf": "/LSW/flDownload.do?flSeq=172105155",
 "t": "확인 결과 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463503",
+"hwp": "/LSW/flDownload.do?flSeq=172105159",
 "n": "24",
-"pdf": "/LSW/flDownload.do?flSeq=167463505",
+"pdf": "/LSW/flDownload.do?flSeq=172105161",
 "t": "확인결과 조치 요청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463509",
+"hwp": "/LSW/flDownload.do?flSeq=172105165",
 "n": "25",
-"pdf": "/LSW/flDownload.do?flSeq=167463511",
+"pdf": "/LSW/flDownload.do?flSeq=172105167",
 "t": "(종합, 안전, 보건) 진단명령서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463515",
+"hwp": "/LSW/flDownload.do?flSeq=172105171",
 "n": "26",
-"pdf": "/LSW/flDownload.do?flSeq=167463517",
+"pdf": "/LSW/flDownload.do?flSeq=172105173",
 "t": "안전보건개선계획 수립ㆍ시행명령서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463521",
+"hwp": "/LSW/flDownload.do?flSeq=172105177",
 "n": "27",
-"pdf": "/LSW/flDownload.do?flSeq=167463523",
+"pdf": "/LSW/flDownload.do?flSeq=172105179",
 "t": "(사용중지, 작업중지) 명령서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463527",
+"hwp": "/LSW/flDownload.do?flSeq=172105183",
 "n": "28",
-"pdf": "/LSW/flDownload.do?flSeq=167463529",
+"pdf": "/LSW/flDownload.do?flSeq=172105185",
 "t": "중대재해 시 작업중지 명령서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463533",
+"hwp": "/LSW/flDownload.do?flSeq=172105189",
 "n": "29",
-"pdf": "/LSW/flDownload.do?flSeq=167463535",
+"pdf": "/LSW/flDownload.do?flSeq=172105191",
 "t": "작업중지명령(전부, 일부)해제신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463539",
+"hwp": "/LSW/flDownload.do?flSeq=172105195",
 "n": "30",
-"pdf": "/LSW/flDownload.do?flSeq=167463541",
+"pdf": "/LSW/flDownload.do?flSeq=172105197",
 "t": "산업재해조사표"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463547",
+"hwp": "/LSW/flDownload.do?flSeq=172105203",
 "n": "31",
-"pdf": "/LSW/flDownload.do?flSeq=167463549",
+"pdf": "/LSW/flDownload.do?flSeq=172105205",
 "t": "유해ㆍ위험작업 도급승인 신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463553",
+"hwp": "/LSW/flDownload.do?flSeq=172105209",
 "n": "32",
-"pdf": "/LSW/flDownload.do?flSeq=167463555",
+"pdf": "/LSW/flDownload.do?flSeq=172105211",
 "t": "유해ㆍ위험작업 도급승인 연장신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463559",
+"hwp": "/LSW/flDownload.do?flSeq=172105215",
 "n": "33",
-"pdf": "/LSW/flDownload.do?flSeq=167463561",
+"pdf": "/LSW/flDownload.do?flSeq=172105217",
 "t": "유해ㆍ위험작업 도급승인 변경신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463565",
+"hwp": "/LSW/flDownload.do?flSeq=172105261",
 "n": "34",
-"pdf": "/LSW/flDownload.do?flSeq=167463567",
+"pdf": "/LSW/flDownload.do?flSeq=172105263",
 "t": "유해ㆍ위험작업 도급승인서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463571",
+"hwp": "/LSW/flDownload.do?flSeq=172105267",
 "n": "35",
-"pdf": "/LSW/flDownload.do?flSeq=167463573",
+"pdf": "/LSW/flDownload.do?flSeq=172105269",
 "t": "공사기간 연장 요청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463577",
+"hwp": "/LSW/flDownload.do?flSeq=172105273",
 "n": "36",
-"pdf": "/LSW/flDownload.do?flSeq=167463579",
+"pdf": "/LSW/flDownload.do?flSeq=172105275",
 "t": "건설공사 설계변경 요청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463583",
+"hwp": "/LSW/flDownload.do?flSeq=172105279",
 "n": "37",
-"pdf": "/LSW/flDownload.do?flSeq=167463585",
+"pdf": "/LSW/flDownload.do?flSeq=172105281",
 "t": "건설공사 설계변경 승인 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463589",
+"hwp": "/LSW/flDownload.do?flSeq=172105285",
 "n": "38",
-"pdf": "/LSW/flDownload.do?flSeq=167463591",
+"pdf": "/LSW/flDownload.do?flSeq=172105287",
 "t": "건설공사 설계변경 불승인 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463595",
+"hwp": "/LSW/flDownload.do?flSeq=172105291",
 "n": "39",
-"pdf": "/LSW/flDownload.do?flSeq=167463597",
+"pdf": "/LSW/flDownload.do?flSeq=172105293",
 "t": "기계등 대여사항 기록부"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463601",
+"hwp": "/LSW/flDownload.do?flSeq=172105297",
 "n": "40",
-"pdf": "/LSW/flDownload.do?flSeq=167463603",
+"pdf": "/LSW/flDownload.do?flSeq=172105379",
 "t": "타워크레인 설치ㆍ해체업(등록, 변경)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463607",
+"hwp": "/LSW/flDownload.do?flSeq=172105383",
 "n": "41",
-"pdf": "/LSW/flDownload.do?flSeq=167463609",
+"pdf": "/LSW/flDownload.do?flSeq=172105385",
 "t": "타워크레인 설치ㆍ해체업 (변경)등록증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463613",
+"hwp": "/LSW/flDownload.do?flSeq=172105389",
 "n": "42",
-"pdf": "/LSW/flDownload.do?flSeq=167463615",
+"pdf": "/LSW/flDownload.do?flSeq=172105391",
 "t": "(예비심사, 서면심사, 개별 제품심사, 형식별 제품심사, 기술능력 및 생산체계심사)안전인증신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463619",
+"hwp": "/LSW/flDownload.do?flSeq=172105395",
 "n": "43",
-"pdf": "/LSW/flDownload.do?flSeq=167463621",
+"pdf": "/LSW/flDownload.do?flSeq=172105397",
 "t": "안전인증 면제신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463625",
+"hwp": "/LSW/flDownload.do?flSeq=172105401",
 "n": "44",
-"pdf": "/LSW/flDownload.do?flSeq=167463627",
+"pdf": "/LSW/flDownload.do?flSeq=172105403",
 "t": "안전인증 면제확인서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463631",
+"hwp": "/LSW/flDownload.do?flSeq=172105407",
 "n": "45",
-"pdf": "/LSW/flDownload.do?flSeq=167463633",
+"pdf": "/LSW/flDownload.do?flSeq=172105409",
 "t": "심사결과 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463637",
+"hwp": "/LSW/flDownload.do?flSeq=172105413",
 "n": "46",
-"pdf": "/LSW/flDownload.do?flSeq=167463639",
+"pdf": "/LSW/flDownload.do?flSeq=172105415",
 "t": "안전인증서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463645",
+"hwp": "/LSW/flDownload.do?flSeq=172105421",
 "n": "47",
-"pdf": "/LSW/flDownload.do?flSeq=167463647",
+"pdf": "/LSW/flDownload.do?flSeq=172105423",
 "t": "안전인증확인 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463651",
+"hwp": "/LSW/flDownload.do?flSeq=172105427",
 "n": "48",
-"pdf": "/LSW/flDownload.do?flSeq=167463653",
+"pdf": "/LSW/flDownload.do?flSeq=172105429",
 "t": "자율안전확인 신고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463657",
+"hwp": "/LSW/flDownload.do?flSeq=172105433",
 "n": "49",
-"pdf": "/LSW/flDownload.do?flSeq=167463659",
+"pdf": "/LSW/flDownload.do?flSeq=172105435",
 "t": "자율안전확인 신고증명서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463663",
+"hwp": "/LSW/flDownload.do?flSeq=172105439",
 "n": "50",
-"pdf": "/LSW/flDownload.do?flSeq=167463665",
+"pdf": "/LSW/flDownload.do?flSeq=172105441",
 "t": "안전검사 신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463669",
+"hwp": "/LSW/flDownload.do?flSeq=172105445",
 "n": "51",
-"pdf": "/LSW/flDownload.do?flSeq=167463671",
+"pdf": "/LSW/flDownload.do?flSeq=172105447",
 "t": "안전검사 불합격 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463675",
+"hwp": "/LSW/flDownload.do?flSeq=172105451",
 "n": "52",
-"pdf": "/LSW/flDownload.do?flSeq=167463677",
+"pdf": "/LSW/flDownload.do?flSeq=172105453",
 "t": "자율검사프로그램 인정신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463681",
+"hwp": "/LSW/flDownload.do?flSeq=172105457",
 "n": "53",
-"pdf": "/LSW/flDownload.do?flSeq=167463683",
+"pdf": "/LSW/flDownload.do?flSeq=172105459",
 "t": "자율검사프로그램 인정서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463687",
+"hwp": "/LSW/flDownload.do?flSeq=172105463",
 "n": "54",
-"pdf": "/LSW/flDownload.do?flSeq=167463689",
+"pdf": "/LSW/flDownload.do?flSeq=172105465",
 "t": "자율검사프로그램 부적합 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463693",
+"hwp": "/LSW/flDownload.do?flSeq=172105469",
 "n": "55",
-"pdf": "/LSW/flDownload.do?flSeq=167463695",
+"pdf": "/LSW/flDownload.do?flSeq=172105471",
 "t": "[안전인증대상기계등 제조업체, 자율안전확인대상기계등 제조업체, 산업재해다발 기계ㆍ기구 및 설비등제조업체, 국소배기장치 및 전체환기장치 시설업체, 소음ㆍ진동 방지장치 시설업체(등록, 변경)]신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463699",
+"hwp": "/LSW/flDownload.do?flSeq=172105475",
 "n": "56",
-"pdf": "/LSW/flDownload.do?flSeq=167463701",
+"pdf": "/LSW/flDownload.do?flSeq=172105477",
 "t": "등록증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463705",
+"hwp": "/LSW/flDownload.do?flSeq=172105481",
 "n": "57",
-"pdf": "/LSW/flDownload.do?flSeq=167463707",
+"pdf": "/LSW/flDownload.do?flSeq=172105483",
 "t": "신규화학물질의 유해성ㆍ위험성 조사보고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463713",
+"hwp": "/LSW/flDownload.do?flSeq=172105489",
 "n": "58",
-"pdf": "/LSW/flDownload.do?flSeq=167463715",
+"pdf": "/LSW/flDownload.do?flSeq=172105491",
 "t": "신규화학물질의 유해성ㆍ위험성 조사보고서 검토 자료제출 요청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463719",
+"hwp": "/LSW/flDownload.do?flSeq=172105495",
 "n": "59",
-"pdf": "/LSW/flDownload.do?flSeq=167463721",
+"pdf": "/LSW/flDownload.do?flSeq=172105497",
 "t": "신규화학물질의 유해성ㆍ위험성 조치사항 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463725",
+"hwp": "/LSW/flDownload.do?flSeq=172105501",
 "n": "60",
-"pdf": "/LSW/flDownload.do?flSeq=167463727",
+"pdf": "/LSW/flDownload.do?flSeq=172105503",
 "t": "신규화학물질의 유해성ㆍ위험성 조사 제외 확인 신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463731",
+"hwp": "/LSW/flDownload.do?flSeq=172105507",
 "n": "61",
-"pdf": "/LSW/flDownload.do?flSeq=167463733",
+"pdf": "/LSW/flDownload.do?flSeq=172105509",
 "t": "화학물질의 유해성ㆍ위험성 조사결과서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463739",
+"hwp": "/LSW/flDownload.do?flSeq=172105515",
 "n": "62",
-"pdf": "/LSW/flDownload.do?flSeq=167463741",
+"pdf": "/LSW/flDownload.do?flSeq=172105517",
 "t": "화학물질 확인서류"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463745",
+"hwp": "/LSW/flDownload.do?flSeq=172105521",
 "n": "63",
-"pdf": "/LSW/flDownload.do?flSeq=167463747",
+"pdf": "/LSW/flDownload.do?flSeq=172105523",
 "t": "물질안전보건자료 비공개(승인, 연장승인)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463753",
+"hwp": "/LSW/flDownload.do?flSeq=172105529",
 "n": "64",
-"pdf": "/LSW/flDownload.do?flSeq=167463755",
+"pdf": "/LSW/flDownload.do?flSeq=172105531",
 "t": "물질안전보건자료 비공개(승인, 연장승인)결과 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463759",
+"hwp": "/LSW/flDownload.do?flSeq=172105535",
 "n": "65",
-"pdf": "/LSW/flDownload.do?flSeq=167463761",
+"pdf": "/LSW/flDownload.do?flSeq=172105537",
 "t": "물질안전보건자료 비공개 승인 이의신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463765",
+"hwp": "/LSW/flDownload.do?flSeq=172105541",
 "n": "66",
-"pdf": "/LSW/flDownload.do?flSeq=167463767",
+"pdf": "/LSW/flDownload.do?flSeq=172105543",
 "t": "물질안전보건자료 비공개 승인 이의신청 결과 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463771",
+"hwp": "/LSW/flDownload.do?flSeq=172105547",
 "n": "67",
-"pdf": "/LSW/flDownload.do?flSeq=167463773",
+"pdf": "/LSW/flDownload.do?flSeq=172105549",
 "t": "물질안전보건자료 비공개 승인 취소 결정 통지서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463777",
+"hwp": "/LSW/flDownload.do?flSeq=172105553",
 "n": "68",
-"pdf": "/LSW/flDownload.do?flSeq=167463779",
+"pdf": "/LSW/flDownload.do?flSeq=172105555",
 "t": "국외제조자에 의한(선임서, 해임서)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463783",
+"hwp": "/LSW/flDownload.do?flSeq=172105559",
 "n": "69",
-"pdf": "/LSW/flDownload.do?flSeq=167463785",
+"pdf": "/LSW/flDownload.do?flSeq=172105561",
 "t": "국외제조자에 의한 선임(해임) 사실 신고증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463789",
+"hwp": "/LSW/flDownload.do?flSeq=172105565",
 "n": "70",
-"pdf": "/LSW/flDownload.do?flSeq=167463791",
+"pdf": "/LSW/flDownload.do?flSeq=172105567",
 "t": "제조등금지물질(제조, 수입, 사용)승인신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463797",
+"hwp": "/LSW/flDownload.do?flSeq=172105573",
 "n": "71",
-"pdf": "/LSW/flDownload.do?flSeq=167463799",
+"pdf": "/LSW/flDownload.do?flSeq=172105575",
 "t": "제조등금지물질(제조, 수입, 사용)승인서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463803",
+"hwp": "/LSW/flDownload.do?flSeq=172105579",
 "n": "72",
-"pdf": "/LSW/flDownload.do?flSeq=167463805",
+"pdf": "/LSW/flDownload.do?flSeq=172105581",
 "t": "(제조, 사용)허가신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463809",
+"hwp": "/LSW/flDownload.do?flSeq=172105585",
 "n": "73",
-"pdf": "/LSW/flDownload.do?flSeq=167463811",
+"pdf": "/LSW/flDownload.do?flSeq=172105587",
 "t": "허가대상물질(제조, 사용)허가증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463815",
+"hwp": "/LSW/flDownload.do?flSeq=172105591",
 "n": "74",
-"pdf": "/LSW/flDownload.do?flSeq=167463817",
+"pdf": "/LSW/flDownload.do?flSeq=172105593",
 "t": "석면조사의 생략 등 확인신청서(석면이 함유되어 있지 않음, 석면이 1퍼센트 초과하여 함유되어 있음,「석면안전관리법」에 따라 석면조사를 함)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463823",
+"hwp": "/LSW/flDownload.do?flSeq=172105599",
 "n": "75",
-"pdf": "/LSW/flDownload.do?flSeq=167463825",
+"pdf": "/LSW/flDownload.do?flSeq=172105601",
 "t": "석면해체ㆍ제거업(등록, 변경)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463829",
+"hwp": "/LSW/flDownload.do?flSeq=172105605",
 "n": "76",
-"pdf": "/LSW/flDownload.do?flSeq=167463831",
+"pdf": "/LSW/flDownload.do?flSeq=172105607",
 "t": "석면해체ㆍ제거업 (변경)등록증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463835",
+"hwp": "/LSW/flDownload.do?flSeq=172105611",
 "n": "77",
-"pdf": "/LSW/flDownload.do?flSeq=167463837",
+"pdf": "/LSW/flDownload.do?flSeq=172105613",
 "t": "석면해체ㆍ제거작업 신고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463843",
+"hwp": "/LSW/flDownload.do?flSeq=172105619",
 "n": "78",
-"pdf": "/LSW/flDownload.do?flSeq=167463845",
+"pdf": "/LSW/flDownload.do?flSeq=172105621",
 "t": "석면해체ㆍ제거작업 변경 신고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463849",
+"hwp": "/LSW/flDownload.do?flSeq=172105625",
 "n": "79",
-"pdf": "/LSW/flDownload.do?flSeq=167463851",
+"pdf": "/LSW/flDownload.do?flSeq=172105627",
 "t": "석면해체ㆍ제거작업(신고, 변경)증명서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463855",
+"hwp": "/LSW/flDownload.do?flSeq=172105631",
 "n": "80",
-"pdf": "/LSW/flDownload.do?flSeq=167463857",
+"pdf": "/LSW/flDownload.do?flSeq=172105633",
 "t": "석면농도측정 결과보고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463861",
+"hwp": "/LSW/flDownload.do?flSeq=172105637",
 "n": "81",
-"pdf": "/LSW/flDownload.do?flSeq=167463863",
+"pdf": "/LSW/flDownload.do?flSeq=172105639",
 "t": "석면농도측정 결과표"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463867",
+"hwp": "/LSW/flDownload.do?flSeq=172105643",
 "n": "82",
-"pdf": "/LSW/flDownload.do?flSeq=167463869",
+"pdf": "/LSW/flDownload.do?flSeq=172105645",
 "t": "작업환경측정 결과보고서(상, 하반기)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463873",
+"hwp": "/LSW/flDownload.do?flSeq=172105649",
 "n": "83",
-"pdf": "/LSW/flDownload.do?flSeq=167463875",
+"pdf": "/LSW/flDownload.do?flSeq=172105651",
 "t": "작업환경측정 결과표(상, 하반기)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463889",
+"hwp": "/LSW/flDownload.do?flSeq=172105665",
 "n": "84",
-"pdf": "/LSW/flDownload.do?flSeq=167463891",
+"pdf": "/LSW/flDownload.do?flSeq=172105667",
 "t": "일반건강진단 결과표"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463899",
+"hwp": "/LSW/flDownload.do?flSeq=172105675",
 "n": "85",
-"pdf": "/LSW/flDownload.do?flSeq=167463901",
+"pdf": "/LSW/flDownload.do?flSeq=172105677",
 "t": "(특수, 배치전, 수시, 임시)건강진단 결과표"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463909",
+"hwp": "/LSW/flDownload.do?flSeq=172105685",
 "n": "86",
-"pdf": "/LSW/flDownload.do?flSeq=167463911",
+"pdf": "/LSW/flDownload.do?flSeq=172105687",
 "t": "사후관리 조치결과 보고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463915",
+"hwp": "/LSW/flDownload.do?flSeq=172105691",
 "n": "87",
-"pdf": "/LSW/flDownload.do?flSeq=167463917",
+"pdf": "/LSW/flDownload.do?flSeq=172105693",
 "t": "근로자 건강관리카드"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463921",
+"hwp": "/LSW/flDownload.do?flSeq=172105697",
 "n": "88",
-"pdf": "/LSW/flDownload.do?flSeq=167463923",
+"pdf": "/LSW/flDownload.do?flSeq=172105699",
 "t": "건강관리카드(발급, 재발급, 기재내용)변경 신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463927",
+"hwp": "/LSW/flDownload.do?flSeq=172105703",
 "n": "89",
-"pdf": "/LSW/flDownload.do?flSeq=167463929",
+"pdf": "/LSW/flDownload.do?flSeq=172105705",
 "t": "지도사 자격시험 응시원서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463935",
+"hwp": "/LSW/flDownload.do?flSeq=172105711",
 "n": "90",
-"pdf": "/LSW/flDownload.do?flSeq=167463937",
+"pdf": "/LSW/flDownload.do?flSeq=172105713",
 "t": "지도사 자격시험 응시자 명부"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463941",
+"hwp": "/LSW/flDownload.do?flSeq=172105717",
 "n": "90의2",
-"pdf": "/LSW/flDownload.do?flSeq=167463943",
+"pdf": "/LSW/flDownload.do?flSeq=172105719",
 "t": "지도사 자격증(발급, 재발급)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463947",
+"hwp": "/LSW/flDownload.do?flSeq=172105723",
 "n": "90의3",
-"pdf": "/LSW/flDownload.do?flSeq=167463949",
+"pdf": "/LSW/flDownload.do?flSeq=172105725",
 "t": "지도사 자격증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463953",
+"hwp": "/LSW/flDownload.do?flSeq=172105729",
 "n": "91",
-"pdf": "/LSW/flDownload.do?flSeq=167463955",
+"pdf": "/LSW/flDownload.do?flSeq=172105731",
 "t": "지도사의 (등록, 갱신, 변경)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463959",
+"hwp": "/LSW/flDownload.do?flSeq=172105735",
 "n": "92",
-"pdf": "/LSW/flDownload.do?flSeq=167463961",
+"pdf": "/LSW/flDownload.do?flSeq=172105737",
 "t": "지도사 등록증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463965",
+"hwp": "/LSW/flDownload.do?flSeq=172105741",
 "n": "93",
-"pdf": "/LSW/flDownload.do?flSeq=167463967",
+"pdf": "/LSW/flDownload.do?flSeq=172105743",
 "t": "지도사 등록증 재발급신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463971",
+"hwp": "/LSW/flDownload.do?flSeq=172105747",
 "n": "94",
-"pdf": "/LSW/flDownload.do?flSeq=167463973",
+"pdf": "/LSW/flDownload.do?flSeq=172105749",
 "t": "지도사 등록부"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463979",
+"hwp": "/LSW/flDownload.do?flSeq=172105755",
 "n": "95",
-"pdf": "/LSW/flDownload.do?flSeq=167463981",
+"pdf": "/LSW/flDownload.do?flSeq=172105757",
 "t": "지도사 등록증 발급대장"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463985",
+"hwp": "/LSW/flDownload.do?flSeq=172105761",
 "n": "96",
-"pdf": "/LSW/flDownload.do?flSeq=167463987",
+"pdf": "/LSW/flDownload.do?flSeq=172105763",
 "t": "지도사(연수교육, 보수교육)이수증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463991",
+"hwp": "/LSW/flDownload.do?flSeq=172105767",
 "n": "97",
-"pdf": "/LSW/flDownload.do?flSeq=167463993",
+"pdf": "/LSW/flDownload.do?flSeq=172105769",
 "t": "보증보험가입 신고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167463997",
+"hwp": "/LSW/flDownload.do?flSeq=172105773",
 "n": "98",
-"pdf": "/LSW/flDownload.do?flSeq=167463999",
+"pdf": "/LSW/flDownload.do?flSeq=172105775",
 "t": "보증보험금 지급사유 발생확인신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167464003",
+"hwp": "/LSW/flDownload.do?flSeq=172105779",
 "n": "99",
-"pdf": "/LSW/flDownload.do?flSeq=167464005",
+"pdf": "/LSW/flDownload.do?flSeq=172105781",
 "t": "보증보험금 지급사유 발생확인서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167464009",
+"hwp": "/LSW/flDownload.do?flSeq=172105785",
 "n": "100",
-"pdf": "/LSW/flDownload.do?flSeq=167464011",
+"pdf": "/LSW/flDownload.do?flSeq=172105787",
 "t": "과징금(납부기한 연장, 분할 납부)신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167464015",
+"hwp": "/LSW/flDownload.do?flSeq=172105791",
 "n": "101",
-"pdf": "/LSW/flDownload.do?flSeq=167464017",
+"pdf": "/LSW/flDownload.do?flSeq=172105793",
 "t": "공사 개요서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167464021",
+"hwp": "/LSW/flDownload.do?flSeq=172105797",
 "n": "102",
-"pdf": "/LSW/flDownload.do?flSeq=167464023",
+"pdf": "/LSW/flDownload.do?flSeq=172105799",
 "t": "산업안전보건관리비 사용계획서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167464029",
+"hwp": "/LSW/flDownload.do?flSeq=172105805",
 "n": "103",
-"pdf": "/LSW/flDownload.do?flSeq=167464031",
+"pdf": "/LSW/flDownload.do?flSeq=172105807",
 "t": "유해위험방지계획서 자체확인 결과서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167464037",
+"hwp": "/LSW/flDownload.do?flSeq=172105813",
 "n": "104",
-"pdf": "/LSW/flDownload.do?flSeq=167464039",
+"pdf": "/LSW/flDownload.do?flSeq=172105815",
 "t": "기술지도계약서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=167464043",
+"hwp": "/LSW/flDownload.do?flSeq=172105819",
 "n": "105",
-"pdf": "/LSW/flDownload.do?flSeq=167464045",
+"pdf": "/LSW/flDownload.do?flSeq=172105821",
 "t": "기술지도 완료증명서"
 }
 ],
 "id": "007364",
-"mst": "288431",
+"mst": "292337",
 "paths": {
 "제100조": [
 "제6장 유해ㆍ위험 기계 등에 대한 조치",
@@ -2722,9 +2722,9 @@
 "제1절 안전보건관리체제"
 ]
 },
-"pno": "00477"
+"pno": "00488"
 },
 "name": "산업안전보건법 시행규칙",
 "pend": [],
-"updated": "2026-10-24"
+"updated": "2026-12-07"
 }
