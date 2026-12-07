@@ -12,7 +12,10 @@
 #             앱 수록 전 새 법령은 law_versions.json에 넣고 base에 코드를 직접 적으면 받음 — Claude 작업 환경은 법제처 접속이 막혀
 #             새 법령 원문을 이 기준본으로 받아 수록한다. 대조(diff·audit)는 종전처럼 arts·bts만 비교
 # - 표준 라이브러리만 사용. 인증키는 어떤 파일·출력에도 남기지 않는다.
-import datetime, difflib, hashlib, json, os, re, sys, time
+# - 2026-12-07: 통신 안정화 — 요청 timeout 30초, 재시도 5회(간격 5·15·45·90초, 429·503 등은 Retry-After 최대 60초),
+#             JSON·XML이 아닌 응답(HTML 오류 페이지 등)도 재시도, 요청 사이 0.5~1초 간격, 전체 32분 한도(작업 40분 안에 보고서 작성).
+#             diff는 1차에 조회 실패한 법령만 남은 시간 200초 초과 시 120~180초 쉬고 한 번 더 조회, 조회 실패 1건이라도 status=error
+import datetime, difflib, email.utils, hashlib, json, os, random, re, sys, time
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
@@ -37,30 +40,97 @@ def scrub(s):
 
 
 # ───────── 통신 ─────────
-def call(endpoint, params, kind='JSON', tries=3):
+TIMEOUT = 30                  # 요청 1건 timeout(초)
+WAITS = (5, 15, 45, 90)       # 재시도 간격(초) — 첫 시도 + 재시도 4회 = 최대 5회
+RETRY_AFTER_MAX = 60          # 서버 Retry-After 상한(초)
+GAP = (0.5, 1.0)              # 요청 사이 간격(초, 무작위)
+BUDGET = 32 * 60              # 전체 통신 한도(초) — 워크플로 timeout-minutes 40 안에서 보고서까지 쓰도록
+T0 = time.monotonic()
+_LAST = [0.0]
+
+
+class Transient(Exception):
+    """재시도할 만한 응답 이상(JSON·XML 아님, 해석 실패 등)"""
+
+
+def snippet(t, ctype=''):
+    """오류 응답 앞부분 — HTML이면 <title>을 앞에 두고 태그·공백을 걷어 120자, 인증키는 가림"""
+    m = re.search(r'<title[^>]*>(.*?)</title>', t, re.S | re.I)
+    s = re.sub(r'\s+', ' ', re.sub(r'<[^>]*>', ' ', t)).strip()
+    s = ((m.group(1).strip() + ' | ') if m else '') + s
+    return scrub(('[%s] ' % ctype if ctype else '') + s[:120])
+
+
+def decode(t, kind, ctype):
+    if kind == 'JSON':
+        s = t.lstrip()
+        if not s.startswith('{'):
+            raise Transient('JSON이 아닌 응답: ' + snippet(t, ctype))
+        try:
+            return json.loads(s)
+        except ValueError as ex:
+            raise Transient('JSON 해석 실패(%s): %s' % (ex, snippet(t, ctype)))
+    try:
+        return ET.fromstring(t)
+    except ET.ParseError as ex:
+        raise Transient('XML 해석 실패(%s): %s' % (ex, snippet(t, ctype)))
+
+
+def retry_after(headers):
+    v = headers.get('Retry-After') if headers is not None else None
+    if not v:
+        return None
+    v = v.strip()
+    if v.isdigit():
+        return int(v)
+    try:
+        d = email.utils.parsedate_to_datetime(v)
+        return max(0, int((d - datetime.datetime.now(datetime.timezone.utc)).total_seconds()))
+    except (TypeError, ValueError, OverflowError):
+        return None
+
+
+def left():
+    return BUDGET - (time.monotonic() - T0)
+
+
+def call(endpoint, params, kind='JSON', tries=len(WAITS) + 1):
     q = dict(params, OC=OC, type=kind)
     url = BASE + endpoint + '?' + urllib.parse.urlencode(q)
     last = ''
     for i in range(tries):
+        if left() <= 0:
+            raise ApiError('실행 시간 한도(%d분) 초과로 조회 중단' % (BUDGET // 60) + (' — 직전 오류: ' + last if last else ''))
+        gap = _LAST[0] + random.uniform(*GAP) - time.monotonic()
+        if gap > 0:
+            time.sleep(gap)
+        hint = None
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'lawon-law-diff'})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                t = r.read().decode('utf-8', 'replace')
+            try:
+                with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                    t = r.read().decode('utf-8', 'replace')
+                    ctype = r.headers.get('Content-Type', '') if r.headers else ''
+            finally:
+                _LAST[0] = time.monotonic()
             if '검증에 실패' in t:
                 raise ApiError('인증키·IP 검증 거절')
-            if kind == 'JSON':
-                s = t.lstrip()
-                if not s.startswith('{'):
-                    raise ApiError('JSON이 아닌 응답: ' + scrub(s[:120]))
-                return json.loads(s)
-            return ET.fromstring(t)
+            return decode(t, kind, ctype)
         except ApiError:
             raise
+        except urllib.error.HTTPError as ex:
+            last = 'HTTP %d %s' % (ex.code, scrub(ex.reason))
+            if ex.code < 500 and ex.code not in (408, 425, 429):   # 요청 자체가 잘못된 4xx는 다시 해도 같음
+                raise ApiError(last + '(재시도 안 함)')
+            hint = retry_after(ex.headers)
+        except Transient as ex:
+            last = str(ex)
         except Exception as ex:
             last = '%s %s' % (type(ex).__name__, scrub(ex))
-            if i < tries - 1:
-                time.sleep(10 * (i + 1))
-    raise ApiError('접속 실패(3회): ' + last)
+        if i < tries - 1:
+            w = WAITS[min(i, len(WAITS) - 1)] if hint is None else min(max(hint, 1), RETRY_AFTER_MAX)
+            time.sleep(max(0, min(w, left())))
+    raise ApiError('접속 실패(%d회): %s' % (tries, last))
 
 
 def listify(v):
@@ -472,18 +542,12 @@ def whole(p):
 
 def cmd_diff(codes, metas, app):
     secs, fails, pend_new = [], [], 0
-    for code in codes:
-        meta = metas[code]
-        snap = load_snap(code)
-        if not snap:
-            fails.append('%s: 기준본 없음 — base 실행 필요' % meta['name'])
-            continue
-        try:
-            st = get_state(code, meta)
-        except ApiError as ex:
-            fails.append('%s: %s' % (meta['name'], ex))
-            continue
+    retry, at, snaps = [], {}, {}   # 2026-12-07: 1차 조회 실패 코드(순서대로) · fails 안 위치 · 기준본
+
+    def check(code, meta, snap):
+        nonlocal pend_new
         old = snap['cur']
+        st = get_state(code, meta)
         c = st['cur']
         if whole(c) != whole(old):
             acked = {p['h']: p for p in snap.get('pend', [])}
@@ -497,6 +561,34 @@ def cmd_diff(codes, metas, app):
             pend_new += 1
             secs.append(section(code, meta['name'], '새 시행 예정 개정(공포번호 %s, 시행 %s)' % (p['pno'] or '-', ymd(p['ef'])), old, p, app)
                         or '### %s — 새 시행 예정 개정(공포번호 %s, 시행 %s)\n- 조문 차이 없음(부칙 등만 변경으로 보임)\n' % (meta['name'], p['pno'] or '-', ymd(p['ef'])))
+
+    for code in codes:
+        meta = metas[code]
+        snap = load_snap(code)
+        if not snap:
+            fails.append('%s: 기준본 없음 — base 실행 필요' % meta['name'])
+            continue
+        try:
+            check(code, meta, snap)
+        except ApiError as ex:
+            at[code] = len(fails)
+            snaps[code] = snap
+            retry.append(code)
+            fails.append('%s: %s' % (meta['name'], ex))
+    if retry:   # 2026-12-07: 실패한 법령만 한 번 더 — 시간이 200초 넘게 남았을 때만 2~3분 쉬고 순서대로
+        if left() > 200:
+            time.sleep(random.uniform(120, 180))
+            for code in retry:
+                meta = metas[code]
+                try:
+                    check(code, meta, snaps[code])
+                    fails[at[code]] = None
+                except ApiError as ex:
+                    fails[at[code]] = '%s: %s' % (meta['name'], ex)
+            fails = [f for f in fails if f is not None]
+        else:
+            for code in retry:
+                fails[at[code]] += ' (시간 부족으로 재조회 못 함)'
     secs = [s for s in secs if s]
     body = ''.join(s + '\n' for s in secs)
     if fails:
@@ -513,7 +605,7 @@ def cmd_diff(codes, metas, app):
     open(os.path.join(ROOT, 'law_diff_issue.md'), 'w', encoding='utf-8').write(short)
     open(os.path.join(ROOT, 'law_diff_title.txt'), 'w', encoding='utf-8').write(title)
     alert = bool(secs or fails)
-    status = 'error' if fails and len(fails) >= max(3, len(codes) // 2) else 'ok'
+    status = 'error' if fails else 'ok'   # 2026-12-07: 1건이라도 실패하면 error(종전: 3건·절반 이상일 때만)
     out(alert=int(alert), sig=sig, status=status)
     print(rep)
 
