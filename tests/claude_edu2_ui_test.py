@@ -107,9 +107,9 @@ with sync_playwright() as pw:
         ok(tag + ' 제16조 넘침 없음', C and not C['over'])
         # 1-3. 법 제77조 비고 안내
         go(p, 'data-art', 'OSH:제77조')
-        ok(tag + ' 제77조 비고 안내', p.evaluate("document.querySelector('%s details.edd summary').innerText.replace(/\\s+/g,' ').trim()" % SUB) == '비고 유해화학물질 안전교육')
+        ok(tag + ' 제77조 비고 안내', p.evaluate("document.querySelector('%s details.edd summary').innerText.replace(/\\s+/g,' ').trim()" % SUB) == '비고 교통안전 교육 · 유해화학물질 안전교육')
         p.locator(SUB + ' details.edd summary').first.click(); p.wait_for_timeout(200); G = gls(p)
-        ok(tag + ' 제77조 풀이(영 제67조제13호라목)', [g['t'] for g in G] == ['영 제67조제13호라목 「물류정책기본법」 제29조제1항 각 호의 위험물질을 운송하는 화물차주'] and G[0]['lk'] and G[0]['h'] >= 43.5, G)
+        ok(tag + ' 제77조 풀이(영 제67조제6호·제13호라목)', [g['t'] for g in G] == ['영 제67조제6호 늘찬배달원으로서 주로 하나의 퀵서비스업자로부터 업무를 의뢰받아 배송 업무를 하는 사람', '영 제67조제13호라목 「물류정책기본법」 제29조제1항 각 호의 위험물질을 운송하는 화물차주'] and all(g['lk'] for g in G), G)
         p.locator(SUB + ' details.edd[open] .edx.lk').first.click(); p.wait_for_timeout(450)
         ok(tag + ' 누르면 시행령 제67조 화면', '산업안전보건법 시행령' in dt(p) and '제67조' in dt(p), dt(p))
         # 2. 법 제32조 — 긴 시간은 아래로, 문구 그대로

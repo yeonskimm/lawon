@@ -51,11 +51,11 @@ D.items.forEach(it=>(it.edu||[]).forEach((x,i)=>ok('주요 의무 '+it.id+' edu[
 
 // 5. 접힌 비고 줄 안내(5-84) — 안내 낱말이 모두 그 비고 원문에 있는지(별표 4가 바뀌면 안내도 다시 봄)
 ok('CORE EDU_NOTE 있음',!!C.EDU_NOTE);
-const NOTE_EXP={'S4.13':'교육 면제 · 교육시간 2분의 1 이상','S4.18':'교육시간 2분의 1 이상','S4.28':'유해화학물질 안전교육'};
+const NOTE_EXP={'S4.13':'교육 면제 · 교육시간 2분의 1 이상','S4.18':'교육시간 2분의 1 이상','S4.28':'교통안전 교육 · 유해화학물질 안전교육'};
 Object.keys(NOTE_EXP).forEach(id=>{ const t=(C.EDU_NOTE||{})[id]; ok('비고 안내 '+id,t===NOTE_EXP[id],t);
   const x=sp(R(id).x); ok('비고 안내 낱말이 원문에 '+id,!!t&&R(id).t==='비고'&&t.split(/\s*·\s*|\s+/).every(w=>x.indexOf(w)>=0),t); });
 ok('비고 안내 대상 = 조문 카드에 나오는 비고 줄',JSON.stringify(Object.keys(C.EDU_NOTE||{}).sort())===JSON.stringify([...new Set([].concat(...Object.keys({'OSH:제29조':1,'OSH:제16조':1,'OSH:제77조':1}).map(k=>[].concat(...Es(k).secs.map(S=>S.rows.filter(r=>r.t==='비고').map(r=>r.id))))))].sort()));
-// 6. 비고가 가리키는 곳 풀이(5-85) — 짝이 원문과 맞는지(별표 4 줄 목 이름, 시행령 별표 1 제1호, 시행령 제67조제13호라목)
+// 6. 비고가 가리키는 곳 풀이(5-85) — 짝이 원문과 맞는지(별표 4 줄 목 이름, 시행령 별표 1 제1호, 시행령 제67조제6호·제13호라목 — 제6호는 2026-12-07 시행규칙 제488호)
 const GL=C.EDU_GL||{};
 ok('CORE EDU_GL 있음',!!C.EDU_GL);
 ok('풀이 대상 = 비고 안내 대상',JSON.stringify(Object.keys(GL).sort())===JSON.stringify(Object.keys(NOTE_EXP).sort()),Object.keys(GL));
@@ -82,6 +82,10 @@ Object.keys(GL).forEach(id=>{ const L=nlines(id);
       ok(nm+' 시행령 제67조 제13호 화물차주·라목 위험물질 운송',g.art==='SD:제67조'&&/13\.[^\n]*화물차주/.test(a)&&sp(a).indexOf(sp('라. 「자동차관리법」 제3조제1항제3호의 일반형 화물자동차나 특수용도형 화물자동차로 「물류정책기본법」 제29조제1항 각 호의 위험물질을 운송하는 사람'))>=0);
       ok(nm+' 풀이 낱말이 제67조 원문에',g.t.split(/\s+/).every(w=>sp(a).indexOf(w)>=0),g.t);
       ok(nm+' 원문이 영 제67조제13호라목을 가리킴',line.indexOf('영 제67조제13호라목')>=0); }
+    else if(g.k==='영 제67조제6호'){ const a=(D.byKey[g.art]||{}).x||'';
+      ok(nm+' 시행령 제67조 제6호 늘찬배달원',g.art==='SD:제67조'&&/\n 6\. [^\n]*늘찬배달원[^\n]*퀵서비스업자/.test(a));
+      ok(nm+' 풀이 낱말이 제67조 원문에',g.t.split(/\s+/).every(w=>sp(a).indexOf(w)>=0),g.t);
+      ok(nm+' 원문이 영 제67조제6호를 가리킴',line.indexOf('영 제67조제6호')>=0); }
     else ok(nm+' 알 수 없는 풀이',false,g); }); });
 console.log((fail?'실패 '+fail+'건':'통과')+' / '+n+'건');
 process.exit(fail?1:0);
