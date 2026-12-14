@@ -15,7 +15,7 @@ if(!SASU.every(c=>L[c])){ ok('수사 법령 4개 수록(사법경찰직무법·�
 // ── 1. 법령 정보·조문 수 ──
 const NAME={JPA:'사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률',SPC:'검사와 특별사법경찰관의 상호협력에 관한 규정',SPCR:'검사와 특별사법경찰관의 상호협력에 관한 규칙',ICR:'검사와 사법경찰관의 상호협력과 일반적 수사준칙에 관한 규정'};
 for(const c of SASU) ok(c+' 법령 이름·절차 규정 표시(적용 판단 없음·현행 고지)',L[c]&&L[c].name===NAME[c]&&L[c].nj===1&&L[c].now===1&&L[c].sasu===1,L[c]);
-ok('법령 순서: 노동감독관 직무집행법 다음 사법경찰직무법 → 협력규정 → 협력규칙 → 수사준칙',Object.keys(L).join().includes('LIO,JPA,SPC,SPCR,ICR'),Object.keys(L).join());
+ok('법령 순서: 노동감독관 직무집행법·시행령·시행규칙 다음 사법경찰직무법 → 협력규정 → 협력규칙 → 수사준칙',Object.keys(L).join().includes('LIO,LIOD,LIOR,JPA,SPC,SPCR,ICR'),Object.keys(L).join());
 ok('조문 수(삭제 조문 제외): 사법경찰직무법 13 · 협력규정 35 · 협력규칙 88 · 수사준칙 88(2027-08-05 신설 2개 포함)',CNT('JPA')===13&&CNT('SPC')===35&&CNT('SPCR')===88&&CNT('ICR')===88,SASU.map(CNT));
 ok('삭제 조문은 수록하지 않음(사법경찰직무법 제2조·제8조, 수사준칙 제15조·제18조)',!A('JPA:제2조')&&!A('JPA:제8조')&&!A('ICR:제15조')&&!A('ICR:제18조'));
 ok('판 표기: 법률 제21995호·대통령령 제36706호·법무부령 제1170호·대통령령 제36704호(모두 2026-10-02 시행)',/제21995호.*2026-10-02 시행/.test(L.JPA.ver)&&/제36706호.*2026-10-02 시행/.test(L.SPC.ver)&&/제1170호.*2026-10-02 시행/.test(L.SPCR.ver)&&/제36704호.*2026-10-02 시행/.test(L.ICR.ver));
@@ -67,8 +67,8 @@ ok('협력규칙 본문이 가리키는 서식은 모두 목록에 있음',D.art
 if(C.missOf){ const mo=C.missOf(D,A('SPCR:제21조')).map(v=>(v.f?'f':'b')+v.n).join(); ok('협력규칙 제21조 → 서식 16·17·18 원문 연결(CORE missOf)',mo==='f16,f17,f18',mo); }
 
 // ── 6. 검색 ──
-const LAB=['GK','GKD','GKR','MW','MWD','MWR','RET','RETD','RETR','EQ','EQD','EQR','FT','FTD','FTR','DISP','DISPD','DISPR','LMC','LMCD','FW','FWD','TU','TUD','TUR','GAM','LIO','JPA','SPC','SPCR','ICR','MWS'];
-const OSH=['OSH','SD','SR','RULE','LIC','SAPA','SAPAD','OAM','LIO','JPA','SPC','SPCR','ICR','CSC','RAG','EDU','CSL','HRS','HRC','HRP','PSM','GRD','SCP','SIP','MSD'];
+const LAB=['GK','GKD','GKR','MW','MWD','MWR','RET','RETD','RETR','EQ','EQD','EQR','FT','FTD','FTR','DISP','DISPD','DISPR','LMC','LMCD','FW','FWD','TU','TUD','TUR','GAM','LIO','LIOD','LIOR','JPA','SPC','SPCR','ICR','MWS'];
+const OSH=['OSH','SD','SR','RULE','LIC','SAPA','SAPAD','OAM','LIO','LIOD','LIOR','JPA','SPC','SPCR','ICR','CSC','RAG','EDU','CSL','HRS','HRC','HRP','PSM','GRD','SCP','SIP','MSD'];
 const ord=Object.keys(L), top=(q,g)=>C.search(D,q,'',ord,g).arts.map(e=>e.l+':'+e.no);
 // 수사 법령은 같은 분야의 법령 조문(집무규정·직무집행법 포함) 뒤에 붙음 → 집무규정이 같은 말을 쓰면 그 뒤 순위(근로기준, 산업안전). 99 = 결과에 포함
 const SQ=[['심야조사','ICR:제21조',1,1],['장시간 조사','ICR:제22조',2,1],['영상녹화','SPCR:제29조',1,1],['진술거부권','SPCR:제26조',2,2],['긴급체포','SPCR:제33조',2,2],['송치서류','SPCR:제69조',3,2],['수사개시 통보','SPC:제15조',2,3],
@@ -83,7 +83,7 @@ for(const [q,c] of [['사법경찰직무법','JPA'],['특별사법경찰관 협�
 ok('용어사전 4개: 피신조서·내사·특사경·수사지휘',['피신조서','내사','특사경','수사지휘'].every(k=>D.syn[k]));
 
 // ── 7. 화면 코드(문자열) ──
-ok('분야 법령: 직무집행법 다음 사법경찰직무법·협력규정·협력규칙·수사준칙(두 분야)',h.includes("'GAM','LIO','JPA','SPC','SPCR','ICR',")&&h.includes("'OAM','LIO','JPA','SPC','SPCR','ICR',"));
+ok('분야 법령: 직무집행법·시행령·시행규칙 다음 사법경찰직무법·협력규정·협력규칙·수사준칙(두 분야)',h.includes("'GAM','LIO','LIOD','LIOR','JPA','SPC','SPCR','ICR',")&&h.includes("'OAM','LIO','LIOD','LIOR','JPA','SPC','SPCR','ICR',"));
 ok('법령집 하위 줄: 협력규칙(par SPC)',L.SPCR.par==='SPC'&&/if\(L\.par\)return L\.par===pk;/.test(h));
 ok('하단 고지: 절차 규정(now)은 현행 법령',h.includes('id="footm"')&&h.includes("'국가법령정보센터에서 현행 법령을 확인하시기 바랍니다.'")&&L.GAM.now===1&&L.OAM.now===1&&!L.LIO.now&&!L.GK.now);
 ok('조문 화면: 준용 카드(jyCard)·목록 표시(jyLab)·그 밖의 수사 법령 조문 접힘(ol)',/function jyCard\(e\)/.test(h)&&/function jyLab\(e\)/.test(h)&&h.includes("foldSec('ol','그 밖의 수사 법령 조문'"));

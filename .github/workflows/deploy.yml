@@ -73,6 +73,8 @@ jobs:
         run: node tests/law20261207_check.js index.html
       - name: 2026-12-08 시행 반영 (산안법 시행규칙 제490호 제69조③·제235조, 근기법 시행규칙 제491호 제16조①6호·별지 제21호서식 삭제, 장 제목)
         run: node tests/law20261208_check.js index.html
+      - name: 2026-12-15 반영 (노동감독관법 시행령·시행규칙 수록, 산안법 시행령 제36540호 시행예정 표기, 과태료 별표·별지 서식 연결)
+        run: node tests/law20261215_check.js index.html
       - name: 의견 보내기 (설정 맨 아래 버튼·문구·전송 항목, 워커 접수·연속 전송 제한·180일 삭제·관리자 목록)
         run: node tests/fb_check.js index.html
       - name: 캐시 삭제 범위 (오늘의안전 저장본 보존)

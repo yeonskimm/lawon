@@ -52,5 +52,5 @@ ok('12.8 DISPR 제10조② 중앙노동감독관 증표·개정 표기', /「노
 ok('12.8 DISPR 제10조① 권한확인증은 그대로', /별지 제9호서식의 권한확인증/.test(g(b,'DISPR:제10조').x));
 ok('법령 표기 파견법 시행규칙 제490호', J.meta.laws.DISPR.ver==='고용노동부령 제490호(2026-12-08 공포ㆍ시행, 타법개정)', J.meta.laws.DISPR.ver);
 ok('법령 표기 임금채권보장법 시행규칙 제490호', J.meta.laws.WGR.ver==='고용노동부령 제490호(2026-12-08 공포ㆍ시행, 타법개정)', J.meta.laws.WGR.ver);
-ok('데이터 기준 meta.asOf 2026-12-08', J.meta.asOf==='2026-12-08', J.meta.asOf);
+ok('데이터 기준 meta.asOf 2026-12-08 이후', J.meta.asOf>='2026-12-08', J.meta.asOf);
 process.exit(f?1:0);
