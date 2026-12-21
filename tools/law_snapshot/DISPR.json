@@ -5,7 +5,7 @@
 "arts": {
 "제10조": {
 "t": "증표",
-"x": "① 법 제19조제1항에 따라 조치를 하는 관계 공무원은 별지 제9호서식의 권한확인증을 관계인에게 보여 주어야 한다. <개정 2019.11.12>\n② 법 제38조제2항에 따라 출입ㆍ검사를 하는 공무원은 「근로감독관증 규칙」에 따른 근로감독관증을 관계인에게 보여 주어야 한다. <신설 2019.11.12>"
+"x": "① 법 제19조제1항에 따라 조치를 하는 관계 공무원은 별지 제9호서식의 권한확인증을 관계인에게 보여 주어야 한다. <개정 2019.11.12>\n② 법 제38조제2항에 따라 출입ㆍ검사를 하는 공무원은 「노동감독관 직무집행법 시행규칙」 제4조에 따른 중앙노동감독관 증표을 관계인에게 보여 주어야 한다. <신설 2019.11.12, 2026.12.8>"
 },
 "제11조": {
 "t": "계약서의 작성등",
@@ -98,65 +98,65 @@
 "t": "행정처분기준(제7조 관련)"
 }
 },
-"ef": "20240612",
+"ef": "20261208",
 "fms": [
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078239",
+"hwp": "/LSW/flDownload.do?flSeq=172348525",
 "n": "1",
-"pdf": "/LSW/flDownload.do?flSeq=141078241",
+"pdf": "/LSW/flDownload.do?flSeq=172348527",
 "t": "근로자파견사업(신규, 갱신) 허가신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078247",
+"hwp": "/LSW/flDownload.do?flSeq=172348533",
 "n": "2",
-"pdf": "/LSW/flDownload.do?flSeq=141078249",
+"pdf": "/LSW/flDownload.do?flSeq=172348535",
 "t": "근로자파견사업계획서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078255",
+"hwp": "/LSW/flDownload.do?flSeq=172348541",
 "n": "3",
-"pdf": "/LSW/flDownload.do?flSeq=141078257",
+"pdf": "/LSW/flDownload.do?flSeq=172348543",
 "t": "근로자파견사업 허가증"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078261",
+"hwp": "/LSW/flDownload.do?flSeq=172348547",
 "n": "4",
-"pdf": "/LSW/flDownload.do?flSeq=141078263",
+"pdf": "/LSW/flDownload.do?flSeq=172348549",
 "t": "근로자파견사업 허가관리대장"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078269",
+"hwp": "/LSW/flDownload.do?flSeq=172348555",
 "n": "5",
-"pdf": "/LSW/flDownload.do?flSeq=141078271",
+"pdf": "/LSW/flDownload.do?flSeq=172348557",
 "t": "근로자파견사업허가증 재발급신청서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078275",
+"hwp": "/LSW/flDownload.do?flSeq=172348561",
 "n": "6",
-"pdf": "/LSW/flDownload.do?flSeq=141078277",
+"pdf": "/LSW/flDownload.do?flSeq=172348563",
 "t": "근로자파견사업(변경허가신청서, 변경신고서)"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078283",
+"hwp": "/LSW/flDownload.do?flSeq=172348569",
 "n": "7",
-"pdf": "/LSW/flDownload.do?flSeq=141078285",
+"pdf": "/LSW/flDownload.do?flSeq=172348571",
 "t": "근로자파견사업 폐지신고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078289",
+"hwp": "/LSW/flDownload.do?flSeq=172348575",
 "n": "8",
-"pdf": "/LSW/flDownload.do?flSeq=141078291",
+"pdf": "/LSW/flDownload.do?flSeq=172348577",
 "t": "(상반기, 하반기)근로자파견사업보고서"
 },
 {
-"hwp": "/LSW/flDownload.do?flSeq=141078297",
+"hwp": "/LSW/flDownload.do?flSeq=172348583",
 "n": "9",
-"pdf": "/LSW/flDownload.do?flSeq=141078299",
+"pdf": "/LSW/flDownload.do?flSeq=172348585",
 "t": "권한확인증"
 }
 ],
 "id": "008563",
-"mst": "263205",
+"mst": "292615",
 "paths": {
 "제10조": [],
 "제11조": [],
@@ -181,9 +181,9 @@
 "제8조": [],
 "제9조": []
 },
-"pno": "00416"
+"pno": "00490"
 },
 "name": "파견근로자 보호 등에 관한 법률 시행규칙",
 "pend": [],
-"updated": "2026-10-24"
+"updated": "2026-12-21"
 }
