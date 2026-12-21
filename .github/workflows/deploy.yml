@@ -75,6 +75,8 @@ jobs:
         run: node tests/law20261208_check.js index.html
       - name: 2026-12-15 반영 (노동감독관법 시행령·시행규칙 수록, 산안법 시행령 제36540호 시행예정 표기, 과태료 별표·별지 서식 연결)
         run: node tests/law20261215_check.js index.html
+      - name: 2026-12-21 반영 (노동감독관 집무규정 훈령 제623호 교체, 근기법 시행령 별표 1 제11장·별표 7 개정일)
+        run: node tests/law20261221_check.js index.html
       - name: 의견 보내기 (설정 맨 아래 버튼·문구·전송 항목, 워커 접수·연속 전송 제한·180일 삭제·관리자 목록)
         run: node tests/fb_check.js index.html
       - name: 캐시 삭제 범위 (오늘의안전 저장본 보존)
