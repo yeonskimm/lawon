@@ -79,6 +79,8 @@ jobs:
         run: node tests/law20261221_check.js index.html
       - name: 의견 보내기 (설정 맨 아래 버튼·문구·전송 항목, 워커 접수·연속 전송 제한·180일 삭제·관리자 목록)
         run: node tests/fb_check.js index.html
+      - name: 별표 문단·조문 번호 렌더링 (점 뒤 공백 없는 항목·날짜/소수점 오탐 방지)
+        run: node tests/doc_level_check.js index.html
       - name: 캐시 삭제 범위 (오늘의안전 저장본 보존)
         run: node tests/check_sw_scope.js service-worker.js
       - name: 배포 정보 자리 (관리자 화면 커밋 번호·최종 업데이트)

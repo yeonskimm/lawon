@@ -2271,7 +2271,7 @@ var EXT='<svg class="xlk" viewBox="0 0 24 24" width="16" height="16" fill="none"
   function difLaw(a,b,old){ var h=difMark(a,b,!old); return difLeg(h,old,b,a)+'<div class="law fm">'+fmtLaw(h)+'</div>'; }
   function fmtLaw(s){   // 항(①)·호(1.)·목(가.) 내어쓰기. 표시만 바꾸고 원문 글자는 그대로
     s=String(s==null?'':s).replace(/<img[^<>]*>\s*<\/img>/g,'(그림은 원문 참조)').replace(/^[ \t]*<\/?img[^<>]*>[ \t]*\n?/gm,'');   // 2026-10-18: 그림 자리 표시
-    var hasC=/(^|\n)\s*[①-⑳]/.test(s), hasH=/(^|\n)\s*\d+(의\d+)?\.\s/.test(s);
+    var hasC=/(^|\n)\s*[①-⑳]/.test(s), hasH=/(^|\n)\s*\d{1,3}(의\d+)?\.(?![\u0001-\u0004]*\d)\s*/.test(s);
     var L1=hasC?1:0, L2=L1+(hasH?1:0), out=[];
     var am=function(t){ return t.replace(/&lt;[^&\n]{0,60}?\d{4}\.\s?\d{1,2}\.\s?\d{1,2}\.?[^&\n]{0,40}?&gt;/g,'<span class="am">$&</span>').replace(/\[(본조신설|전문개정|제목개정|종전|시행일)[^\]]{0,80}\]/g,'<span class="am">$&</span>'); };
     var dm=function(h){ return h.replace(/\u0001/g,'<u class="dif">').replace(/\u0002/g,'</u>').replace(/\u0003/g,'<s class="dfd">').replace(/\u0004/g,'</s>'); };
@@ -2280,8 +2280,8 @@ var EXT='<svg class="xlk" viewBox="0 0 24 24" width="16" height="16" fill="none"
       if(/^\s*[│├└┌┬┴┼─┐┘┤]/.test(ln)){ out.push('<div class="lt">'+escRaw(ln)+'</div>'); return; }
       var t=ln.replace(/^\s+/,''), m, ld=''; while(/^[\u0001\u0003]/.test(t)){ ld+=t.charAt(0); t=t.slice(1).replace(/^\s+/,''); }
       if((m=/^([①-⑳])\s*/.exec(t)))return put(0,m[1],ld+t.slice(m[0].length));
-      if((m=/^(\d+(?:의\d+)?\.)\s+/.exec(t)))return put(L1,m[1],ld+t.slice(m[0].length));
-      if((m=/^([가나다라마바사아자차카타파하](?:의\d+)?\.)\s+/.exec(t)))return put(L2,m[1],ld+t.slice(m[0].length));
+      if((m=(ld.indexOf('\u0003')>=0?/^(\d+(?:의\d+)?\.)\s+/:/^(\d{1,3}(?:의\d+)?\.)(?![\u0001-\u0004]*\d)\s*/).exec(t)))return put(L1,m[1],ld+t.slice(m[0].length));
+      if((m=(ld.indexOf('\u0003')>=0?/^([가나다라마바사아자차카타파하](?:의\d+)?\.)\s+/:/^([가나다라마바사아자차카타파하](?:의\d+)?\.)\s*/).exec(t)))return put(L2,m[1],ld+t.slice(m[0].length));
       if((m=/^(\d+\))\s+/.exec(t)))return put(Math.min(L2+1,3),m[1],ld+t.slice(m[0].length));
       out.push('<div class="lw lx">'+dm(am(escRaw(ld+t)))+'</div>');
     });
@@ -3354,7 +3354,7 @@ var UPDATED=BUILD.app||'2026-09-29';   // 최종 업데이트(앱 파일을 고�
     en.el.innerHTML=h;
     if(T.kind==='doc'&&en.spec.hl&&!en.hlDone){ en.hlDone=1; var el=en.el.querySelector('.dhl'); if(el)setTimeout(function(){ try{el.scrollIntoView({block:'center'});}catch(e){} },30); } }
   // 2026-09-29: 원문형 별표(기관 인력·시설 기준 등) — 문단은 번호 단계별 들여쓰기, 표는 원문 칸 그대로(넓으면 가로 밀기)
-  function docLv(s){ return /^\d+(의\d+)?\.\s/.test(s)?0:/^[가-힣]\.\s/.test(s)?1:/^\d+\)/.test(s)?2:/^[가-힣]\)/.test(s)?3:/^\(\d+\)/.test(s)?4:/^\([가-힣]\)/.test(s)?5:-1; }
+  function docLv(s){ return /^\d{1,3}(의\d+)?\.(?![\u0001-\u0004]*\d)\s*/.test(s)?0:/^[가-힣]\.\s*/.test(s)?1:/^\d+\)/.test(s)?2:/^[가-힣]\)/.test(s)?3:/^\(\d+\)/.test(s)?4:/^\([가-힣]\)/.test(s)?5:-1; }
   function docPara(p,hr){ var ls=p.split('\n'), lv=0, out='';   // hr: 검색으로 연 줄 → 그 구간 강조
     ls.forEach(function(l,i){ var s=l.replace(/^\s+/,''), on=hr&&(!hr.ln||(i>=hr.ln[0]&&i<hr.ln[1])); if(!s){ out+='<p class="dsp"></p>'; return; } var k=docLv(s); if(k>=0)lv=k; else if(/^(비고|※|주\)|참고|\(참고\))/.test(s))lv=0;
       out+='<p class="dln l'+(k>=0?lv:lv+'c')+(on?' dhl':'')+'">'+esc(s)+'</p>'; });
