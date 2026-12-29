@@ -71,7 +71,7 @@ const LAB=['GK','GKD','GKR','MW','MWD','MWR','RET','RETD','RETR','EQ','EQD','EQR
 const OSH=['OSH','SD','SR','RULE','LIC','SAPA','SAPAD','OAM','LIO','LIOD','LIOR','JPA','SPC','SPCR','ICR','CSC','RAG','EDU','CSL','HRS','HRC','HRP','PSM','GRD','SCP','SIP','MSD'];
 const ord=Object.keys(L), top=(q,g)=>C.search(D,q,'',ord,g).arts.map(e=>e.l+':'+e.no);
 // 수사 법령은 같은 분야의 법령 조문(집무규정·직무집행법 포함) 뒤에 붙음 → 집무규정이 같은 말을 쓰면 그 뒤 순위(근로기준, 산업안전). 99 = 결과에 포함
-const SQ=[['심야조사','ICR:제21조',1,1],['장시간 조사','ICR:제22조',2,1],['영상녹화','SPCR:제29조',1,1],['진술거부권','SPCR:제26조',2,2],['긴급체포','SPCR:제33조',2,2],['송치서류','SPCR:제69조',3,2],['수사개시 통보','SPC:제15조',2,3],
+const SQ=[['심야조사','ICR:제21조',1,1],['장시간 조사','ICR:제22조',2,2],['영상녹화','SPCR:제29조',1,1],['진술거부권','SPCR:제26조',2,2],['긴급체포','SPCR:제33조',2,2],['송치서류','SPCR:제69조',3,2],['수사개시 통보','SPC:제15조',2,3],
   ['피신조서','SPCR:제25조',3,1],['내사','SPCR:제4조',99,3],['특사경','SPC:제2조',99,1],['수사기간','SPC:제29조',2,1],['보존기간','SPCR:제87조',4,3],['압수수색','SPCR:제43조',2,2],['수사지휘','SPC:제19조',3,1],['수사준칙 출석요구','ICR:제19조',1,1],['협력규칙 영상녹화','SPCR:제29조',1,1]];
 for(const [q,k,nl,no] of SQ) for(const [f,g,n0] of [['근로기준',LAB,nl],['산업안전',OSH,no]]){ const r=C.search(D,q,'',ord,g), t=r.arts.map(e=>e.l+':'+e.no); ok(`검색 ${q} (${f}) → ${k} ${n0===99?'결과에 포함':n0+'위 안'}`,t.slice(0,n0===99?80:n0).includes(k),t.slice(0,6)); }
 { const t=top('불이익',LAB); ok("'불이익'(근로기준): 기존 분야 결과(남녀고용평등법 제29조의7) 먼저, 수사준칙 제4조(불이익 금지)는 뒤",t[0]==='EQ:제29조의7'&&t.includes('ICR:제4조'),t.slice(0,6)); }

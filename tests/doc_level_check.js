@@ -65,7 +65,7 @@ const rep=[[ 'GAM:제3조', '<div class="lw l2"><span class="lp">가\.</span><sp
  ['GAM:제3조', '<div class="lw l2"><span class="lp">나\.</span><span>신고사건의 접수 및 처리</span>' ],
  ['CWD:제4조의3', '<div class="lw l2"><span class="lp">가\.</span><span>「국가기술자격법」에 따른 국가기술자격' ],
  ['DWD:제11조', '<div class="lw l1"><span class="lp">가\.</span><span>「고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률」' ],
- ['OAM:제9조', '<div class="lw l2"><span class="lp">가\.</span><span>산안법 시행규칙 제3조에 따른 중대재해' ] ];
+ ['OAM:제44조', '<div class="lw l2"><span class="lp">가\.</span><span>해당 사업장에서 최근 1년간 화재ㆍ폭발, 붕괴 등 동일한 유형의 사고가 있었던 경우' ] ];
 rep.forEach(([k,pat],i)=>{ const e=byK[k]; chk('대표 항목 클래스 #'+(i+1)+' '+k, !!e && new RegExp(pat).test(fmtLaw(e.x))); });
 // 원문 줄 전체가 그대로 그려지는지(대표 원문 일치)
 chk('GAM 제65조 가.수면시간… 원문 줄·lw l2', !!byK['GAM:제65조'] && fmtLaw(byK['GAM:제65조'].x).indexOf('<div class="lw l2"><span class="lp">가\.</span><span>수면시간 또는 근로자가 자유로이 이용할 수 있는 휴게시간이 8시간 이상 확보되어 있는 경우</span>')>=0);

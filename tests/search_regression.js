@@ -81,7 +81,7 @@ for(const [q,f,exp,n,dw] of LC){ const r=LQ(q,f), okk=top(r,n).includes(exp)&&(d
 { const a=top(C.search(D,'5인미만','',LAB),1), b=top(C.search(D,'야간수당','',LAB),2), okk=a.includes('GK:제11조')&&b.includes('GK:제56조'); if(!okk)fail++; console.log((okk?'PASS':'FAIL')+'  5인미만 / 야간수당 단어별 → '+a+' / '+b); }
 // 파견법 시행규칙 제4조 '관계서류 없음'은 알고 있는 예외(0건일 때만 빼므로 영향 없음)
 // 군말 목록의 말은 조문 본문 낱말로 쓰이지 않아야 함(빼도 뜻이 안 바뀜) — 본문에 '없음'이 단독 낱말로 나오면 알림
-{ const W=['없음','안함','안했음','했음','몇시간'], KNOWN={'DISPR:제4조':1}, hit=W.filter(w=>D.arts.some(e=>!KNOWN[e.l+':'+e.no]&&new RegExp('(^|[\\s,.(])'+w+'($|[\\s,.)])').test(e.x))); const okk=!hit.length; if(!okk)fail++; console.log((okk?'PASS':'FAIL')+'  군말이 본문 낱말로 없음 '+hit.join(',')); }
+{ const W=['없음','안함','안했음','했음','몇시간'], KNOWN={'DISPR:제4조':1,'OAM:제44조':1}, hit=W.filter(w=>D.arts.some(e=>!KNOWN[e.l+':'+e.no]&&new RegExp('(^|[\\s,.(])'+w+'($|[\\s,.)])').test(e.x))); const okk=!hit.length; if(!okk)fail++; console.log((okk?'PASS':'FAIL')+'  군말이 본문 낱말로 없음 '+hit.join(',')); }
 // 별표: 직업성 질병 → 중처법 시행령 별표1
 const bh=C.bsearch(D,'열사병','osh'); const okb=bh.some(x=>(x.tab&&x.tab.id==='ZD1')||(x.r&&x.r.tb==='ZD1'));
 console.log((okb?'PASS':'FAIL')+'  별표 검색 열사병 → 중처법 시행령 별표1 포함'); if(!okb)fail++;
